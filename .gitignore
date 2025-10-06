@@ -1,0 +1,46 @@
+# Node modules
+node_modules/
+
+# Environment variables
+.env
+.env.*.local
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Coverage
+coverage/
+.nyc_output/
+
+# Build / dist folders (nếu có)
+dist/
+build/
+
+# Temporary files
+.tmp/
+temp/
+.DS_Store
+
+# Uploaded files
+uploads/
+public/uploads/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+
+# OS metadata
+Thumbs.db
+
+# Cache
+.cache/
+.eslintcache
+
+# Docker
+docker-compose.override.yml
