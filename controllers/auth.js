@@ -76,7 +76,7 @@ module.exports = {
                             ? { email: emailOrUsername }
                             : { provider: 'local', username: emailOrUsername };
 
-            const user = await User.findOne(query).select('+password');
+            const user = await User.findOne(query).select('+password').populate('role');
             if (!user || user.provider !== 'local') {
                 return res.status(400).json({
                     error: 'Invalid credentials',

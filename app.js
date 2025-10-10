@@ -10,6 +10,7 @@ var indexRouter = require('./routes/index');
 var rolesRouter = require('./routes/roles');
 var usersRouter = require('./routes/users');
 var authRouter = require('./routes/auth');
+var authorRouter = require('./routes/authors');
 
 dotenv.config();
 var app = express();
@@ -24,6 +25,7 @@ app.use('/', indexRouter);
 app.use('/users', usersRouter);
 app.use('/roles', rolesRouter);
 app.use('/auth', authRouter);
+app.use('/authors', authorRouter);
 
 mongoose.connect(process.env.MONGODB_URI);
 mongoose.connection.on('connected', () => {
